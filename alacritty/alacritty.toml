@@ -1,0 +1,80 @@
+general.import = [ "~/.config/omarchy/current/theme/alacritty.toml" ]
+
+[colors.primary]
+background = "#111111"
+foreground = "#FF9C1A"
+
+[colors.cursor]
+text = "#111111"
+cursor = "#FF9C1A"
+
+[colors.vi_mode_cursor]
+text = "#111111"
+cursor = "#FF9C1A"
+
+[colors.search.matches]
+foreground = "#111111"
+background = "#CB613C"
+
+[colors.search.focused_match]
+foreground = "#111111"
+background = "#BF9767"
+
+[colors.footer_bar]
+foreground = "#111111"
+background = "#FF9C1A"
+
+[colors.selection]
+text = "#111111"
+background = "#FF9C1A"
+
+[colors.normal]
+black = "#111111"
+red = "#CB613C"
+green = "#5A723B"
+yellow = "#FF9C1A"
+blue = "#324054"
+magenta = "#838FFF"
+cyan = "#93D4DB"
+white = "#FFFFFF"
+
+[colors.bright]
+black = "#111111"
+red = "#CB613C"
+green = "#5A723B"
+yellow = "#FF9C1A"
+blue = "#324054"
+magenta = "#838FFF"
+cyan = "#93D4DB"
+white = "#FFFFFF"
+
+
+
+
+[env]
+TERM = "xterm-256color"
+
+[terminal.shell]
+program = "/usr/bin/fish"
+
+[font]
+normal = { family = "JetBrainsMono Nerd Font Mono" }
+bold = { family = "JetBrainsMono Nerd Font Mono" }
+italic = { family = "JetBrainsMono Nerd Font Mono" }
+size = 9
+
+[window]
+opacity = 0.0
+padding.x = 5
+padding.y = 5
+decorations = "None"
+
+[keyboard]
+bindings = [
+{ key = "Insert", mods = "Shift", action = "Paste" },
+{ key = "Insert", mods = "Control", action = "Copy" }
+]
+
+
+[terminal]
+osc52 = "CopyPaste"

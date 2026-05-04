@@ -1,0 +1,23 @@
+@import '../../../.local/share/omarchy/default/walker/themes/omarchy-default/style.css';
+
+*{
+  color: #FF9C1A;
+}
+
+child:selected .item-box * {
+  color: #838FFF;
+}
+
+.box-wrapper,
+.keybind-hints {
+  background: rgba(17, 17, 17, 0.1);
+}
+
+.search-container {
+  background: transparent;
+}
+
+.box-wrapper {
+  border-radius: 8px;
+  border: 2px solid #FF9C1A
+}
